@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1220">
+    <title>Cybersecurity | Red Team</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-icon">⌘</div>
+            <div>
+                <h1>CYBERSECURITY <span>RED TEAM</span></h1>
+                <p>STUDY TRACKER · PAINEL DE FORMAÇÃO</p>
+            </div>
+        </div>
+
+        <button class="button button-ghost" id="exportBtn" type="button">
+            Exportar backup
+        </button>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">CENTRAL DE APRENDIZADO</p>
+                <h2>Seu conhecimento.<br><span>Seu progresso.</span></h2>
+                <p class="welcome-text">
+                    Acompanhe cada etapa da sua formação em Cybersecurity e Red Team.
+                </p>
+            </div>
+
+            <div class="welcome-mark" aria-hidden="true">RT<span>_</span></div>
+        </section>
+
+        <section class="stats-grid">
+
+            <article class="stat-card">
+                <span class="stat-label">PROGRESSO GERAL</span>
+                <strong id="overallPercent">0%</strong>
+                <div class="progress-track">
+                    <div class="progress-fill" id="overallBar"></div>
+                </div>
+                <small id="overallCount">0 de 0 conteúdos concluídos</small>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-label">MÓDULOS CONCLUÍDOS</span>
+                <strong id="completedModules">0/22</strong>
+                <small>Módulos com todos os tópicos finalizados</small>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-label">CONTEÚDOS PENDENTES</span>
+                <strong id="pendingCount">0</strong>
+                <small>Assuntos que ainda faltam estudar</small>
+            </article>
+
+        </section>
+
+        <section class="workspace">
+
+            <div class="content-column">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">TRILHA DE APRENDIZADO</p>
+                        <h2>Conteúdos da formação</h2>
+                    </div>
+
+                    <span class="counter" id="moduleCounter">22 módulos</span>
+                </div>
+
+                <div class="toolbar">
+                    <input
+                        id="searchInput"
+                        type="search"
+                        placeholder="Buscar módulo ou conteúdo..."
+                        aria-label="Buscar conteúdo"
+                    >
+
+                    <select id="filterSelect" aria-label="Filtrar conteúdos">
+                        <option value="all">Todos os conteúdos</option>
+                        <option value="pending">Pendentes</option>
+                        <option value="done">Concluídos</option>
+                    </select>
+                </div>
+
+                <div id="modulesList" class="modules-list"></div>
+
+            </div>
+
+            <aside class="notes-column">
+
+                <div class="notes-card">
+
+                    <div class="notes-heading">
+                        <div>
+                            <p class="eyebrow">ANOTAÇÕES PESSOAIS</p>
+                            <h2>Bloco de notas</h2>
+                        </div>
+
+                        <span class="notes-icon">✎</span>
+                    </div>
+
+                    <p class="notes-description">
+                        Registre conceitos, dúvidas, comandos, ideias e observações dos seus estudos.
+                    </p>
+
+                    <label for="notesArea">MINHAS ANOTAÇÕES</label>
+
+                    <textarea
+                        id="notesArea"
+                        placeholder="Comece a escrever suas anotações aqui..."
+                    ></textarea>
+
+                    <div class="notes-footer">
+                        <span id="saveStatus">Salvo neste dispositivo</span>
+
+                        <button class="button button-small" id="clearNotesBtn" type="button">
+                            Limpar notas
+                        </button>
+                    </div>
+
+                    <p class="privacy-note">
+                        Suas informações ficam salvas localmente neste navegador, usando LocalStorage.
+                    </p>
+
+                </div>
+
+                <div class="tip-card">
+                    <span class="tip-symbol">⌁</span>
+                    <h3>Consistência acima da pressa.</h3>
+                    <p>
+                        Marque um assunto como concluído quando realmente compreender
+                        o conteúdo e conseguir explicar o que aprendeu.
+                    </p>
+                </div>
+
+            </aside>
+
+        </section>
+
+        <footer class="footer">
+            <span>CYBERSECURITY · RED TEAM STUDY TRACKER</span>
+            <span>Progresso salvo automaticamente</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
